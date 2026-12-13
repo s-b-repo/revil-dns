@@ -225,6 +225,8 @@ void transfer_file_to_c2(SSL* ssl, const char* filepath) {
             break;
         }
     }
+    fclose(file);
+}
 
 // Main loop that communicates with the C2 server while performing random actions
 void main_loop(SSL* ssl) {
